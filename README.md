@@ -821,6 +821,10 @@ We have surveyed papers related to Large Language Model hallucination. This incl
 
    *Shaolei Zhang, Tian Yu, Yang Feng* [[paper]](https://arxiv.org/abs/2402.17811) 2024.02
 
+10. **Mitigating Hallucinations in Large Language Models via Decoder Layer Skipping** `ICASSP 2026`
+
+   *Hanze Li, Jinhao You, Yichen Guo, Kai Tang, Shuangyang Xie, Xiande Huang* [[paper]](https://arxiv.org/abs/2606.00819) 2026.05
+
 **Faithfulness Enhanced Decoding**
 
 1. **Sticking to the Facts: Confident Decoding for Faithful Data-to-Text Generation** `arXiv 2019`
